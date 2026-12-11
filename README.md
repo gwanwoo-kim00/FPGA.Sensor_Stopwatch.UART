@@ -5,6 +5,7 @@ Basys3 보드 하나에서 스톱워치, 시계, 초음파 거리 센서(SR04), 
 - 기간: 2026.08 (반도체 설계 및 검증 교육, 2인 팀 프로젝트)
 - 보드 / 툴: Basys3 (Artix-7), Vivado, Verilog
 - 담당: UART 데이터 경로 중 ASCII 송신부와 디코더 (`ascii_sender.v`, `ascii_time_sender.v`, `ascii_decoder.v`)
+- 발표 자료: [docs/FPGA.Sensor_Stopwatch.UART_presentation.pdf](docs/FPGA.Sensor_Stopwatch.UART_presentation.pdf)
 
 | 스톱워치 | 시계 |
 |---|---|
